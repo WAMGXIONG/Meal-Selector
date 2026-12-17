@@ -1,0 +1,95 @@
+{
+  "revision": 26,
+  "dishes": [
+    {
+      "id": "4b7d9900-7b6c-422d-9405-a006887291bc",
+      "name": "西苑三楼米饭",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "542e9488-523a-43a4-8645-f50914a1c2fd",
+      "name": "朝鲜凉拌菜",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "201efba1-c72e-4c26-ac90-500cd355b41d",
+      "name": "一家人炒饭",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "7223dce5-36f9-4f39-a55c-1702341f1681",
+      "name": "沙县",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "60337ff9-81bc-4990-a490-561128d1ad74",
+      "name": "朱家小馆（东）",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "1aecbe6d-fb33-42de-a1ee-7b9fc3337273",
+      "name": "羊肉泡馍（东一）",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "e4eb17f6-355a-4c96-8f40-ff6fbc0f3161",
+      "name": "仁信套餐",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "7bcaa3bd-fd98-4169-981c-36a40e105a2f",
+      "name": "纸包鱼",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "8d3248b3-a55f-46f9-b33b-2445eb76e67a",
+      "name": "工大宾馆",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "74901203-fea5-45aa-a5f6-bf7752c5e451",
+      "name": "猪肚鸡",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "c59d6d7c-22d6-454c-8a32-37997bd09c89",
+      "name": "减脂餐（西二）",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "1d1eab03-e5d6-4935-9d5e-e4e902820398",
+      "name": "自选（西三）",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "992ff614-a7d6-465b-ab10-86d199560638",
+      "name": "西一自选",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "0f39fadb-101c-48f0-928f-8142b85219f4",
+      "name": "口水鸡",
+      "category": "家常菜",
+      "enabled": true
+    },
+    {
+      "id": "5625ae5e-f04e-4784-bcef-0f8a96622e57",
+      "name": "小啤啤",
+      "category": "家常菜",
+      "enabled": true
+    }
+  ]
+}

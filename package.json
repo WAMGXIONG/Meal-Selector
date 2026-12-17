@@ -1,0 +1,12 @@
+{
+  "name": "today-meal-picker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "电脑管理菜单，手机扫码随机选菜",
+  "scripts": {
+    "start": "node server.cjs --open",
+    "test": "node --test test/*.test.cjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "qrcode": "1.5.4" }
+}

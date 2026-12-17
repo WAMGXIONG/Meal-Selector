@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f8fa"><title>今天吃什么 · 随机选一道</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/app.css"><script src="/mobile.js" type="module"></script></head>
+<body class="mobile-body">
+  <header class="mobile-header"><a href="/" class="brand"><span class="brand-mark">食</span><span>今天吃什么<span class="brand-sub">把纠结，交给随机。</span></span></a><span class="small-tag">随心选一餐</span></header>
+  <main class="mobile-main">
+    <section class="mobile-intro"><span class="eyebrow">GOOD FOOD, GOOD MOOD</span><h1>这一餐，<br>让惊喜来决定<span class="orange">。</span></h1><p>从你的专属菜单里，选出今天的好味道。</p></section>
+    <section class="picker-card" aria-label="随机选菜">
+      <div class="bowl-art" aria-hidden="true"><svg viewBox="0 0 300 190" fill="none"><ellipse cx="150" cy="171" rx="96" ry="10" fill="#e9d4c2" opacity=".35"/><path d="M121 24c-13 15 13 20 0 36M151 15c-13 15 13 20 0 36M180 27c-13 15 13 20 0 36" stroke="#edb584" stroke-width="4" stroke-linecap="round"/><path d="M62 105h176c-7 43-36 65-88 65s-81-22-88-65Z" fill="#ed6c35"/><path d="M70 117c19 13 55 18 80 18s65-6 80-18" stroke="#f7a277" stroke-width="3"/><ellipse cx="150" cy="102" rx="88" ry="28" fill="#fff8ed" stroke="#d95b28" stroke-width="5"/><path d="M86 100c7-18 22-25 34-10 10-24 32-22 43-6 17-16 29-7 36 4 15-1 21 8 22 15-29 19-105 18-135-3Z" fill="#fff"/><path d="M96 103c-9-13 6-26 20-18 13-15 26-3 20 10-8 12-23 16-40 8Z" fill="#5b9b58"/><path d="M163 107c-9-17 4-33 19-30 14 3 22 15 17 25-12 6-24 7-36 5Z" fill="#f3b345"/><circle cx="180" cy="92" r="9" fill="#ffd978"/><path d="m127 101 18-13 14 12-17 13Z" fill="#ed7b4e"/><path d="m215 84 38-57m-29 63 40-56" stroke="#704633" stroke-width="6" stroke-linecap="round"/><path d="M128 170h44" stroke="#b94d22" stroke-width="5" stroke-linecap="round"/><path d="m48 67 4 10 10 3-10 4-4 10-4-10-10-4 10-3Z" fill="#f4b55d"/><circle cx="247" cy="122" r="4" fill="#e3a064"/></svg></div>
+      <p class="result-caption" id="result-caption">美味正在候选中</p><h2 id="result-name" aria-live="polite">今天吃点什么？</h2><p id="result-note" class="result-note">准备好，把选择交给我</p>
+      <div class="category-area"><span class="field-label">想吃哪一类</span><div id="mobile-categories" class="chips" aria-label="菜品分类"><button class="chip active" data-category="" aria-pressed="true">全部菜品</button></div></div>
+      <button id="pick-button" class="primary pick-button" disabled><span class="dice" aria-hidden="true">⚄</span><span id="pick-label">正在加载菜单…</span></button><p id="pool-note" class="pool-note">连接你的专属菜单</p>
+      <p id="mobile-error" class="error-text" role="alert" hidden></p><button id="retry-menu" class="text-button" hidden>重新连接</button>
+    </section>
+    <section id="history-section" class="history-section" hidden><div class="section-title"><h2>刚刚的灵感</h2><button id="clear-history" class="text-button">清空记录</button></div><div id="history-list" class="history-list"></div></section>
+    <footer class="mobile-footer">好好吃饭，也是认真生活。<span>菜单由电脑端管理 · 每一道都有机会</span></footer>
+  </main>
+</body></html>
