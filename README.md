@@ -34,7 +34,7 @@
 
 ## 运行环境与命令
 
-需要 Node.js 和 npm。启动文件优先使用系统 PATH 中的 Node.js，也支持当前电脑的 `D:\node\node.exe`。项目附带依赖时，启动和生成二维码均不需要互联网；如果依赖被删除，启动文件会尝试联网重新安装。
+需要 Node.js 和 npm。启动文件优先使用系统 PATH 中的 Node.js，也支持当前电脑的 `..\node\node.exe`。项目附带依赖时，启动和生成二维码均不需要互联网；如果依赖被删除，启动文件会尝试联网重新安装。
 
 在项目目录打开终端，也可以执行：
 
@@ -48,7 +48,7 @@ npm start
 默认端口为 `3210`。如果提示端口被占用，先关闭已打开的吃饭选择器窗口；确实需要更换端口时，可在 PowerShell 中执行：
 
 ```powershell
-cd D:\wx
+cd root
 $env:PORT = '3211'
 .\start.cmd
 ```
@@ -64,7 +64,7 @@ npm test
 ## 文件结构
 
 ```text
-D:\wx\
+root:
   start.cmd          双击启动
   server.cjs         本地服务、菜品保存、随机选择与二维码
   public\            电脑和手机网页
